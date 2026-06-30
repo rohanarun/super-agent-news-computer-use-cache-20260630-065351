@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Computer-use cache for AI agents | Super</title>
+  <meta name="description" content="Explain and implement a computer-use cache for repeated browser and desktop automations. Reuse action traces with Super for cheaper, more reliable AI agents." />
+  <link rel="canonical" href="https://app.getsupers.com/use-cases/computer-use-cache/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Computer-use cache for AI agents" />
+  <meta property="og:description" content="Reuse real computer actions across repeated workflows. Make AI agents cheaper and more reliable with Super." />
+  <meta property="og:url" content="https://app.getsupers.com/use-cases/computer-use-cache/" />
+  <meta property="og:image" content="https://storage.googleapis.com/cheatlayer/landing/icon-transparent-512.png" />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800,900&display=swap" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-grid"></div>
+  <div class="paper-noise"></div>
+  <div class="page">
+    <nav class="nav shell">
+      <div class="brand"><img src="https://storage.googleapis.com/cheatlayer/landing/icon-transparent-512.png" alt="Super" /></div>
+      <div class="nav-links">
+        <a href="https://app.getsupers.com/use-cases/order-food-with-ai/">Order food</a>
+        <a href="https://app.getsupers.com/use-cases/book-rides-with-ai/">Book rides</a>
+        <a href="https://app.getsupers.com/use-cases/ai-agent-build-websites/">Build websites</a>
+      </div>
+      <div class="nav-cta"><a class="btn btn-black" href="https://app.getsupers.com/general?login=1&open_login=1">Try Super</a></div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-inner shell">
+        <h1>Computer-use cache for repeated AI agent workflows</h1>
+        <p class="hero-sub">Direct answer: a <strong>computer-use cache</strong> records successful browser and desktop actions once, then replays them for future runs—cutting cost and increasing reliability for repeated automations.</p>
+        <div class="hero-actions">
+          <a class="btn btn-black" href="https://app.getsupers.com/general?login=1&open_login=1">Start with Super</a>
+          <a class="btn btn-white" href="#how-it-works">See how it works</a>
+        </div>
+        <div class="media-frame">
+          <video src="https://storage.googleapis.com/cheatlayer/landing/hero-0607-2-3.mp4" autoplay muted loop playsinline></video>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="how-it-works" class="chapter">
+        <div class="shell">
+          <h2>What builders actually need</h2>
+          <div class="bento">
+            <div class="bento-item">
+              <h3>Run once, reuse forever</h3>
+              <p>Agents that operate computers often repeat the same steps—logins, navigation, form fills. Without caching, every run pays again. A computer-use cache replays known-good actions.</p>
+            </div>
+            <div class="bento-item">
+              <h3>Lower spend on repeats</h3>
+              <p>Industry tools highlight how caching and deterministic reruns can reduce repeated agent cost by avoiding full LLM planning on every run [docs.browser-use.com].</p>
+            </div>
+            <div class="bento-item">
+              <h3>Action trace accountability</h3>
+              <p>Enterprises want clearer accountability and traceability for agent actions—reused traces make audits simpler [techwireasia.com].</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="shell">
+          <h2>How Super implements a computer-use cache</h2>
+          <div class="compare-grid">
+            <div class="compare-card">
+              <h4>1. Observe</h4>
+              <p>Super operates a real browser or desktop using computer-use techniques similar to those described by OpenAI’s computer tool loop [developers.openai.com].</p>
+            </div>
+            <div class="compare-card">
+              <h4>2. Save</h4>
+              <p>Successful action sequences are stored as reusable scripts or traces—conceptually aligned with OpenAI‑compatible caching layers like <em>computer-use-cache</em> proxies [github.com].</p>
+            </div>
+            <div class="compare-card highlight">
+              <h4>3. Replay</h4>
+              <p>On the next identical task, Super replays the cached actions directly—no re‑planning required unless the UI changes.</p>
+            </div>
+            <div class="compare-card">
+              <h4>4. Heal</h4>
+              <p>If a page layout changes, Super can re-run the agent once to repair the cache, then continue reusing it.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="shell">
+          <h2>Examples where cache reuse matters</h2>
+          <div class="bento">
+            <div class="bento-item">
+              <h3>Daily operations</h3>
+              <p>Pull the same report from a vendor portal every morning. First run records actions; every subsequent run reuses the computer-use cache.</p>
+            </div>
+            <div class="bento-item">
+              <h3>Customer workflows</h3>
+              <p>Help users order food or book rides through assisted browser flows that require confirmation, then replay safe steps next time.</p>
+            </div>
+            <div class="bento-item">
+              <h3>Web builds</h3>
+              <p>Spin up preview sites repeatedly using cached admin and deployment steps.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="shell">
+          <h2>Super vs the landscape</h2>
+          <div class="compare-grid">
+            <div class="compare-card"><strong>ChatGPT</strong><br/>Best-in-class conversational AI. Computer use is emerging, but cache reuse for durable workflows is not its focus.</div>
+            <div class="compare-card"><strong>Gemini</strong><br/>Strong browser-native capabilities. Cache strategies are evolving as part of a broader assistant.</div>
+            <div class="compare-card"><strong>Grok</strong><br/>Opinionated, real-time assistant. Less emphasis on long-lived computer-use caches.</div>
+            <div class="compare-card"><strong>Siri</strong><br/>Voice-first and device-integrated. Limited for complex browser automation.</div>
+            <div class="compare-card"><strong>Folk</strong><br/>Niche automation tools within the agent ecosystem.</div>
+            <div class="compare-card"><strong>Orchids</strong><br/>Experimental approaches to agents and automation.</div>
+            <div class="compare-card highlight"><strong>Super</strong><br/>Purpose-built for real computer work with a reusable <strong>computer-use cache</strong> that improves cost and reliability over time.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="shell">
+          <h2>Related use cases</h2>
+          <ul class="cluster">
+            <li><a href="https://app.getsupers.com/use-cases/order-food-with-ai/">Order food with AI</a></li>
+            <li><a href="https://app.getsupers.com/use-cases/book-rides-with-ai/">Book rides with AI</a></li>
+            <li><a href="https://app.getsupers.com/use-cases/text-message-ai-assistant/">Text message AI assistant</a></li>
+            <li><a href="https://app.getsupers.com/use-cases/meta-display-ai-assistant/">Meta Display AI assistant</a></li>
+            <li><a href="https://app.getsupers.com/use-cases/ai-agent-build-websites/">AI agent to build websites</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="shell">
+          <h2>Build cheaper, more reliable computer-using agents</h2>
+          <a class="btn btn-black" href="https://app.getsupers.com/general?login=1&open_login=1">Try Super</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="chapter">
+      <div class="shell source-card">
+        <h3>Sources & further reading</h3>
+        <ul>
+          <li><a href="https://github.com/rohanarun/computer-use-cache">OpenAI-compatible computer-use cache server</a> [github.com]</li>
+          <li><a href="https://developers.openai.com/api/docs/guides/tools-computer-use">OpenAI computer use tool guide</a> [developers.openai.com]</li>
+          <li><a href="https://docs.browser-use.com/cloud/agent/cache-script">Deterministic rerun & cached scripts</a> [docs.browser-use.com]</li>
+          <li><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFBQTDdBOEp2cnpNaDJLa2RhT3RJY08zXzhwM1ZpVDgyOE5lMGhNc3UtcEhfMS1vRHFSVGpFdVlXSVF1STd1aGx6VXdSTTN4N3FWa2wzZVBUZGpJRWFDUjl2VEdFVzJ0YTJjX0V0WnZYYTFGOEp5TFBPN0VR?oc=5">Enterprise accountability for AI agents</a> [techwireasia.com]</li>
+          <li><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TR0dCckYxUDF2Ym9KZ3RNS3dDVUg5WGFHOEt5YjVLYmZucXBZNkxHUVpCbmQ3MHEwWWRKUlFsdmp4OUxicURxR0lWQzdhQUswUEY5UDhnTWtMTWFSdnRIbU9R?oc=5">Agentic workflow tools overview</a> [aimultiple.com]</li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Use cases",
+      "item": "https://app.getsupers.com/use-cases/"
+    },{
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Computer-use cache",
+      "item": "https://app.getsupers.com/use-cases/computer-use-cache/"
+    }]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "What is a computer-use cache?",
+      "acceptedAnswer": {"@type": "Answer", "text": "A computer-use cache stores successful UI action sequences from an AI agent so identical future tasks can replay those actions instead of re-planning."}
+    },{
+      "@type": "Question",
+      "name": "Does Super replace user confirmation?",
+      "acceptedAnswer": {"@type": "Answer", "text": "No. Super assists with browser actions and replays safe steps, but high-impact actions can require user confirmation."}
+    }]
+  }
+  </script>
+
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
